@@ -1,1 +1,0 @@
-# Kuroma-Shop-
